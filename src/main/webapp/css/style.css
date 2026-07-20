@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #1a1a2e;
+    color: #333;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+form {
+    max-width: 450px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.form-row label {
+    width: 100px;
+    font-weight: 600;
+    color: #1a1a2e;
+    flex-shrink: 0;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="date"] {
+    flex: 1;
+    padding: 7px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #1e5fd9;
+}
+
+form input[type="submit"] {
+    grid-column: 1 / -1;
+    background-color: #1fa84c;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+form input[type="submit"]:hover {
+    background-color: #178a3e;
+}
+
+table {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #1e5fd9;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+table tr:nth-child(even) {
+    background-color: #f4f6fb;
+}
+
+table tr:hover {
+    background-color: #e8edfa;
+}
+
+table a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-right: 6px;
+}
+
+table a[href^="edit"] {
+    background-color: #1e5fd9;
+}
+
+table a[href^="edit"]:hover {
+    background-color: #1747a6;
+}
+
+table a[href^="delete"] {
+    background-color: #d92b2b;
+}
+
+table a[href^="delete"]:hover {
+    background-color: #a81f1f;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+    color: #1fa84c;
+}
